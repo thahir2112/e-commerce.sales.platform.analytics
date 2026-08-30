@@ -109,8 +109,8 @@ Using SQL Common Table Expressions (CTEs) and window functions (`NTILE(5)`):
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/thahir2112/Sales_Platform_Analytics.git
-cd Sales_Platform_Analytics
+git clone https://github.com/thahir2112/e-commerce.sales.platform.analytics.git
+cd e-commerce.sales.platform.analytics
 ```
 
 ### 2. Install Dependencies
